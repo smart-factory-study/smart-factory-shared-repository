@@ -88,6 +88,17 @@
         "integration"
       ],
       "path": "issues/ISSUE-88d9231d-a0a1-4923-9181-f80bc2ff0dac.yaml"
+    },
+    {
+      "issue_id": "ISSUE-41b0b91f-5d53-4eb2-987b-a97a2c42a1d6",
+      "type": "DOCUMENT_CHANGE",
+      "summary": "Vision 모델 판정(YOLOv8, Grad-CAM) 복귀: pass-through 현재 범위를 대체하고 Vision Result 값·Grad-CAM 기록·성능 기준을 다시 적용",
+      "attention": [
+        "factory-simulator",
+        "factory-operations",
+        "integration"
+      ],
+      "path": "issues/ISSUE-41b0b91f-5d53-4eb2-987b-a97a2c42a1d6.yaml"
     }
   ]
 }
